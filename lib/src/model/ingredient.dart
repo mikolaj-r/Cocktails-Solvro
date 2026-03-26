@@ -6,7 +6,7 @@ class Ingredient {
   final String? description;
   final bool? alcohol;
   final String? type;
-  final double? percentage;
+  final num? percentage;
   final String? imageUrl;
   final String? measure;
 
